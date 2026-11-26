@@ -1,5 +1,15 @@
 # Tab Frame Extractor
 
+Turn [a YouTube guitar tutorial video](https://www.youtube.com/watch?v=2S2fVBcd9jY) like this:
+
+![youtube video with tabs on the bottom](./docs/before.jpg)
+
+Into this:
+
+![html file with only the tabs](./docs/after.jpg)
+
+---
+
 Extract tablature frames from either a YouTube video or a local video
 file and create a vertically scrollable HTML viewer.
 
