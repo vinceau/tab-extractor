@@ -190,41 +190,16 @@ python3 tab_extractor.py \
 
 ## Options
 
-  -------------------------------------------------------------------------------
-  Option                            Required              Default Description
-  --------------------- -------------------- -------------------- ---------------
-  `source`                               Yes                  --- YouTube URL or
-                                                                  path to a local
-                                                                  video file
-
-  `--start`                              Yes                  --- Start timestamp
-
-  `--end`                                Yes                  --- End timestamp
-
-  `--interval`                            No                `2.5` Seconds between
-                                                                  extracted
-                                                                  frames
-
-  `--resolution`                          No                `720` Maximum YouTube
-                                                                  download
-                                                                  resolution:
-                                                                  `480` or `720`.
-                                                                  Ignored for
-                                                                  local files
-
-  `--crop-percentage`                     No                 `50` Percentage of
-                                                                  each frame to
-                                                                  retain (greater
-                                                                  than 0 and up
-                                                                  to 100)
-
-  `--crop-position`                       No             `bottom` Which edge to
-                                                                  retain: `top`
-                                                                  or `bottom`
-
-  `--output`                              No         `tab_output` Output
-                                                                  directory
-  -------------------------------------------------------------------------------
+| Option              | Required | Default      | Description                                                                  |
+| ------------------- | -------- | ------------ | ---------------------------------------------------------------------------- |
+| `source`            | Yes      | ---          | YouTube URL or path to a local video file                                    |
+| `--start`           | Yes      | ---          | Start timestamp                                                              |
+| `--end`             | Yes      | ---          | End timestamp                                                                |
+| `--interval`        | No       | `2.5`        | Seconds between extracted frames                                             |
+| `--resolution`      | No       | `720`        | Maximum YouTube download resolution: `480` or `720`. Ignored for local files |
+| `--crop-percentage` | No       | `50`         | Percentage of each frame to retain (greater than 0 and up to 100)            |
+| `--crop-position`   | No       | `bottom`     | Which edge to retain: `top` or `bottom`                                      |
+| `--output`          | No       | `tab_output` | Output directory                                                             |
 
 ### Timestamp formats
 
@@ -241,12 +216,12 @@ The end timestamp must be later than the start timestamp.
 `--crop-percentage` specifies how much of the frame to **keep**, not how
 much to remove.
 
-  Command                                         Result
-  ----------------------------------------------- -----------------------
-  `--crop-percentage 50 --crop-position bottom`   Keep the bottom 50%
-  `--crop-percentage 30 --crop-position bottom`   Keep the bottom 30%
-  `--crop-percentage 30 --crop-position top`      Keep the top 30%
-  `--crop-percentage 100`                         Keep the entire frame
+| Command                                       | Result                |
+| --------------------------------------------- | --------------------- |
+| `--crop-percentage 50 --crop-position bottom` | Keep the bottom 50%   |
+| `--crop-percentage 30 --crop-position bottom` | Keep the bottom 30%   |
+| `--crop-percentage 30 --crop-position top`    | Keep the top 30%      |
+| `--crop-percentage 100`                       | Keep the entire frame |
 
 ## Output
 
