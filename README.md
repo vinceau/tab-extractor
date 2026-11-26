@@ -89,14 +89,14 @@ to fail when downloading videos.
 
 ### 3. Get the script
 
-Save `youtube_tab_extractor.py` in your working directory.
+Save `tab_extractor.py` in your working directory.
 
 No additional Python packages are required.
 
 ## Usage
 
 ``` bash
-python3 youtube_tab_extractor.py SOURCE --start START --end END [OPTIONS]
+python3 tab_extractor.py SOURCE --start START --end END [OPTIONS]
 ```
 
 `SOURCE` is either a YouTube URL or a path to a local video file. The
@@ -107,7 +107,7 @@ start and end timestamps are required.
 Extract frames from 1:20 to 3:45:
 
 ``` bash
-python3 youtube_tab_extractor.py \
+python3 tab_extractor.py \
   "https://www.youtube.com/watch?v=VIDEO_ID" \
   --start 01:20 \
   --end 03:45
@@ -119,7 +119,7 @@ seconds, and keeps the bottom 50% of each frame.
 ### Local video example
 
 ``` bash
-python3 youtube_tab_extractor.py \
+python3 tab_extractor.py \
   "~/Videos/guitar-tutorial.mp4" \
   --start 01:20 \
   --end 03:45
@@ -137,7 +137,7 @@ The resolution option only affects YouTube downloads. It has no effect
 on local files.
 
 ``` bash
-python3 youtube_tab_extractor.py \
+python3 tab_extractor.py \
   "https://www.youtube.com/watch?v=VIDEO_ID" \
   --start 01:20 \
   --end 03:45 \
@@ -147,7 +147,7 @@ python3 youtube_tab_extractor.py \
 #### Keep the bottom 40%
 
 ``` bash
-python3 youtube_tab_extractor.py \
+python3 tab_extractor.py \
   "https://www.youtube.com/watch?v=VIDEO_ID" \
   --start 01:20 \
   --end 03:45 \
@@ -159,7 +159,7 @@ python3 youtube_tab_extractor.py \
 Useful when the tablature appears near the top of the video:
 
 ``` bash
-python3 youtube_tab_extractor.py \
+python3 tab_extractor.py \
   "https://www.youtube.com/watch?v=VIDEO_ID" \
   --start 01:20 \
   --end 03:45 \
@@ -170,7 +170,7 @@ python3 youtube_tab_extractor.py \
 #### Extract a frame every 8 seconds
 
 ``` bash
-python3 youtube_tab_extractor.py \
+python3 tab_extractor.py \
   "~/Videos/guitar-tutorial.mp4" \
   --start 01:20 \
   --end 03:45 \
@@ -180,7 +180,7 @@ python3 youtube_tab_extractor.py \
 #### Use a custom output directory
 
 ``` bash
-python3 youtube_tab_extractor.py \
+python3 tab_extractor.py \
   "~/Videos/guitar-tutorial.mp4" \
   --start 80 \
   --end 225 \
